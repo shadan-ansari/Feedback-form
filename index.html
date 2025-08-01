@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <title>Feedback Form</title>
+ </head>
+ <body>
+
+  <h2>Feedback Form</h2>
+
+   <form>
+    <!-- Type of Feedback -->
+    <label for="feedback-type">Type of Feedback:</label><br>
+    <select id="feedback-type" name="feedback">
+      <option value="positive">Positive</option>
+      <option value="neutral">Neutral</option>
+      <option value="negative">Negative</option>
+    </select>
+
+    <br><br>
+
+    <!-- Services Used -->
+    <label>Services Used:</label><br>
+    <input type="checkbox" id="service1" name="services" value="service1">
+    <label for="service1"> Service 1</label><br>
+
+    <input type="checkbox" id="service2" name="services" value="service2">
+    <label for="service2"> Service 2</label><br>
+
+    <input type="checkbox" id="service3" name="services" value="service3">
+    <label for="service3"> Service 3</label><br>
+
+    <br>
+
+    <!-- Additional Comments with Placeholder -->
+    <textarea name="comments" rows="4" cols="30" placeholder="Additional Comments..."></textarea>
+
+    <br><br>
+
+    <!-- Submit Button -->
+    <button type="submit">Submit Feedback</button>
+   </form>
+
+</body>
+</html>
